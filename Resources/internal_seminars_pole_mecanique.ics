@@ -3,7 +3,6 @@ PRODID:-//Mozilla.org/NONSGML Mozilla Calendar V1.1//EN
 VERSION:2.0
 NAME:internal_seminars_pole_mecanique
 X-WR-CALNAME:internal_seminars_pole_mecanique
-X-WR-TIMEZONE:Europe/Paris
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
 X-TZINFO:Europe/Berlin[2025b]
@@ -1106,6 +1105,19 @@ UID:3e389c52-26e3-4e97-ac8b-0d4c62e73d02
 SUMMARY:To Be Announced
 DTSTART;TZID=Europe/Paris:20270323T104500
 DTEND;TZID=Europe/Paris:20270323T114500
+TRANSP:OPAQUE
+LOCATION:104-10-55 (meeting Room near the Amphitheatre of Pôle Mécanique)
+X-MOZ-GENERATION:1
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261117T130750Z
+LAST-MODIFIED:20261201T101634Z
+DTSTAMP:20261201T101634Z
+UID:eac3e97b-38c8-47eb-94c3-03bb1363a45d
+SUMMARY:Roundtable - How to apply to assistant-professor positions? by Alex
+ andre Daby-Seesaram
+DTSTART;TZID=Europe/Paris:20261208T104500
+DTEND;TZID=Europe/Paris:20261208T114500
 TRANSP:OPAQUE
 LOCATION:104-10-55 (meeting Room near the Amphitheatre of Pôle Mécanique)
 X-MOZ-GENERATION:1
