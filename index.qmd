@@ -33,10 +33,23 @@ In addition to this page, you can find:
 ### {{< fa angles-right >}} Upcoming seminar
 
 ::::: {.talk-card}
-### 1st of December 2026 
-**Title:** To Be Announced
+### 15th of December 2026 
+**Title 1:** Estimation of the sound power radiated from panels excited by a turbulent boundary layer
  <br>
-**Speaker:**  Carlos Perez Garcia (LMS) <br><br>
+**Speaker 1:**  Xavier Plouseau-Guédé (IMSIA) <br><br>
+**Title 2:** To Be Announced
+ <br>
+**Speaker 1:**  Alexandre Alvaro (LadHyX) <br><br>
+**Venue:** Amphitheatre of Pôle Mécanique
+:::::
+
+### {{< fa angles-right >}} Upcoming roundtable
+
+::::: {.talk-card}
+### 8th of December 2026 
+**Title:** How to apply to assistant-professor positions?
+ <br>
+**Speaker:**  Alexandre Daby-Seesaram (LMI) <br><br>
 **Venue:** 104-10-55 (meeting Room near the Amphitheatre of Pôle Mécanique)
 :::::
 
