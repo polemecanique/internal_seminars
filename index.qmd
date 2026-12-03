@@ -39,7 +39,7 @@ In addition to this page, you can find:
 **Speaker 1:**  Xavier Plouseau-Guédé (IMSIA) <br><br>
 **Title 2:** Multi-material 4D printing to generate 3D microstructures
  <br>
-**Speaker 2:**  Alexandre Alvaro (LadHyX) <br><br>
+**Speaker 2:**  Alexandre Avaro (LadHyX) <br><br>
 **Venue:** Amphitheatre of Pôle Mécanique
 :::::
 
