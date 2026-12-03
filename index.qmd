@@ -37,9 +37,9 @@ In addition to this page, you can find:
 **Title 1:** Estimation of the sound power radiated from panels excited by a turbulent boundary layer
  <br>
 **Speaker 1:**  Xavier Plouseau-Guédé (IMSIA) <br><br>
-**Title 2:** To Be Announced
+**Title 2:** Multi-material 4D printing to generate 3D microstructures
  <br>
-**Speaker 1:**  Alexandre Alvaro (LadHyX) <br><br>
+**Speaker 2:**  Alexandre Alvaro (LadHyX) <br><br>
 **Venue:** Amphitheatre of Pôle Mécanique
 :::::
 
