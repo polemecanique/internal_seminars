@@ -5,7 +5,53 @@ format:
     page-layout: full
 ---
 
+## {{< iconify fa6-solid:clock-rotate-left >}} &nbsp; Past roundtables
+
+::::: {.talk-card}
+### 8th of December 2026
+**Title:** How to apply to assistant-professor positions?
+<br>
+**Speaker:** Alexandre Daby-Seesaram (LMI)
+:::::
+
 ## {{< iconify fa6-solid:clock-rotate-left >}} &nbsp; Past talks
+
+::::: {.talk-card}
+### 1st of December 2026
+**Title:** Programming Magneto-Responsive Structures: From Bistability to Reprogrammabilit
+<br>
+**Speaker:** Carlos Perez Garcia (LMS)
+:::::
+
+::::: {.talk-card}
+### 17th of November 2026
+**Title:** Experimental Study of Flow Bistability in the Pre-Stall Regime of an Asymmetric Airfoil
+<br>
+**Speaker:** José Manuel Camacho Sanchez (IMSIA)
+::::: 
+
+
+::::: {.talk-card}
+### 3rd of November 2026
+**Title:** Engineering Functional Biointerfaces for Tissue Repair: From Surface Chemistry for Guiding Cell Behavior to Bioabsorbable Implants
+<br>
+**Speaker:* Nguyen Ngoc Tuan (Chimie ParisTech)
+:::::
+
+::::: {.talk-card}
+### 3rd of July 2026
+**Title1:** Tomographic shearmetry of dynamic flows at cell surfaces using nanoprobles
+<br>
+**Speaker1:** Arianna Giannetti (LadHyX)
+<br><br>
+**Title2:** Path-following methods for quasi-static crack propagation : Application to phase-field fracture
+<br>
+**Speaker2:** Flavien Loiseau (IMSIA)
+
+::: {.button}
+[<iconify-icon icon="fa-solid:chalkboard" aria-label="Announcement"></iconify-icon> Announcement](Resources/Documents/Presentations/2026/F_Loiseau_A_Giannetti.pdf){.button target="_blank"}
+:::
+:::::
 
 ::::: {.talk-card}
 ### 26th of June 2026
