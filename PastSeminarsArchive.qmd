@@ -8,6 +8,28 @@ format:
 ## {{< iconify fa6-solid:clock-rotate-left >}} &nbsp; Past talks
 
 ::::: {.talk-card}
+### 26th of June 2026
+**Title:** Experimental and numerical investigation of aeroacoustic installation effects on small-scale multi-rotor systems in hover 
+<br>
+**Speaker:** Khalil El Ouni (IMSIA)
+
+::: {.button}
+[<iconify-icon icon="fa-solid:chalkboard" aria-label="Announcement"></iconify-icon> Announcement](Resources/Documents/Presentations/2026/K_El_Ouni.pdf){.button target="_blank"}
+:::
+
+::::: {.talk-card}
+### 19th of June 2026
+**Title:** Staying on course - what a fruit fly can teach us about walking straight
+<br>
+**Speaker:** Ania Chrzanowska (Paris Brain Institute)
+
+::: {.button}
+[<iconify-icon icon="fa-solid:chalkboard" aria-label="Announcement"></iconify-icon> Announcement](Resources/Documents/Presentations/2026/A_Chrzanowska.pdf){.button target="_blank"}
+:::
+
+:::::
+
+::::: {.talk-card}
 ### 12th of June 2026 
 
 **Title 1:** Crowding sensitiveness in epithelium: when biking to the lab starts a mechanobiology story
