@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://polemecanique.github.io/index.html</loc>
+    <lastmod>2026-12-08T13:44:32.840Z</lastmod>
+  </url>
+  <url>
     <loc>https://polemecanique.github.io/AdditionalResources.html</loc>
-    <lastmod>2026-12-08T13:37:14.153Z</lastmod>
+    <lastmod>2026-12-08T13:44:32.345Z</lastmod>
   </url>
   <url>
     <loc>https://polemecanique.github.io/PastSeminarsArchive.html</loc>
-    <lastmod>2026-12-08T13:37:14.153Z</lastmod>
-  </url>
-  <url>
-    <loc>https://polemecanique.github.io/index.html</loc>
-    <lastmod>2026-12-08T13:37:14.629Z</lastmod>
+    <lastmod>2026-12-08T13:44:32.345Z</lastmod>
   </url>
 </urlset>
