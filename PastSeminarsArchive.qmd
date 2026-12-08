@@ -35,7 +35,7 @@ format:
 ### 3rd of November 2026
 **Title:** Engineering Functional Biointerfaces for Tissue Repair: From Surface Chemistry for Guiding Cell Behavior to Bioabsorbable Implants
 <br>
-**Speaker:* Nguyen Ngoc Tuan (Chimie ParisTech)
+**Speaker:** Nguyen Ngoc Tuan (Chimie ParisTech)
 :::::
 
 ::::: {.talk-card}
