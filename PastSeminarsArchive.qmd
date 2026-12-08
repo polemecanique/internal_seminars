@@ -16,6 +16,7 @@ format:
 ::: {.button}
 [<iconify-icon icon="fa-solid:chalkboard" aria-label="Announcement"></iconify-icon> Announcement](Resources/Documents/Presentations/2026/K_El_Ouni.pdf){.button target="_blank"}
 :::
+:::::
 
 ::::: {.talk-card}
 ### 19th of June 2026
