@@ -46,11 +46,7 @@ In addition to this page, you can find:
 ### {{< fa angles-right >}} Upcoming roundtable
 
 ::::: {.talk-card}
-### 8th of December 2026 
-**Title:** How to apply to assistant-professor positions?
- <br>
-**Speaker:**  Alexandre Daby-Seesaram (LMI) <br><br>
-**Venue:** 104-10-55 (meeting Room near the Amphitheatre of Pôle Mécanique)
+TBA
 :::::
 
 
